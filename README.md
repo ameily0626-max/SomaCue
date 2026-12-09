@@ -4,13 +4,13 @@
 
 SomaCue is a wearable wellness system concept for people experiencing ongoing stress, sensory overload, or difficulty getting started on everyday tasks. In these moments, subtle bodily cues can be easy to miss or hard to interpret. By combining body sensing with guided relaxation, SomaCue explores how to help people recognize these cues and take small, manageable steps to respond.
 
-[**Try the interactive demo →**](https://vacinteractive-tide-demo.ameily0626.chatgpt.site/?demo=1&trigger=overload#actions) · [**Explore the full Figma design →**](https://www.figma.com/design/sHTnOnHDOHwFUmYdKUVbXF/SomaCue?node-id=15-1995)
+[**Try the interactive demo →**](https://vacinteractive-tide-demo.ameily0626.chatgpt.site/?demo=1&trigger=overload#actions) · [**Explore the full Figma design →**](https://www.figma.com/design/IDHpSYzB6BNVQt9PWnXCFM/SomaCue?node-id=0-1)
 
 ## About this prototype
 
 This repository presents the project through selected interface designs and a working mobile web demo. The demo uses simulated signals to illustrate the experience; it does not read live wearable sensors or provide medical assessment.
 
-The screenshots below are the refined presentation screens from the top row of the Figma canvas. The full screen collection and flow states remain in the original Figma file. Selected visual designs may differ from the live demo.
+The screenshots below are the refined presentation screens from the top row of the Figma canvas. The full screen collection and flow states are available through the shared Figma file. Selected visual designs may differ from the live demo.
 
 ## Notice and check in
 
@@ -51,8 +51,7 @@ Record how the support felt, view simulated signals in context, and revisit feel
 
 ## Full design and research
 
-- [Full Figma screen collection](https://www.figma.com/design/sHTnOnHDOHwFUmYdKUVbXF/SomaCue?node-id=15-1995): actions, check-in, sound support, ear accessory, small starts, rest and reflection, health, signals and insights, settings, and the simulator.
-- [Refined presentation screens](https://www.figma.com/design/sHTnOnHDOHwFUmYdKUVbXF/SomaCue?node-id=83-4048): the selected visual designs shown here.
+- [Full Figma screen collection](https://www.figma.com/design/IDHpSYzB6BNVQt9PWnXCFM/SomaCue?node-id=0-1): actions, check-in, sound support, ear accessory, small starts, rest and reflection, health, signals and insights, settings, and the simulator.
 - [Interview research](https://github.com/ameily0626-max/Interview-questions): supporting interview materials and findings.
 
 ## Repository contents
